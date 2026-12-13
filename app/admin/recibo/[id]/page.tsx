@@ -40,8 +40,8 @@ export default async function ReceiptPage({ params }: { params: Promise<{ id: st
         <PrintButton />
       </div>
 
-      <article className="card p-8 text-sm print:border-0 print:p-0 print:shadow-none">
-        <header className="flex items-start justify-between gap-6 border-b border-line pb-6">
+      <article className="card p-5 text-sm sm:p-8 print:border-0 print:p-0 print:shadow-none">
+        <header className="flex flex-wrap items-start justify-between gap-x-6 gap-y-4 border-b border-line pb-6">
           <div>
             <Logo name={business.name} />
             <p className="mt-3 text-muted">
@@ -49,7 +49,7 @@ export default async function ReceiptPage({ params }: { params: Promise<{ id: st
               {shopPhone && <span className="block">Tel. {formatPhone(shopPhone)}</span>}
             </p>
           </div>
-          <div className="text-right">
+          <div className="sm:text-right">
             <p className="eyebrow text-muted">Orden de servicio</p>
             <p className="mt-1 whitespace-nowrap font-mono text-2xl font-bold">{order.folio}</p>
             <p className="mt-1 text-muted">{formatDateTime(order.receivedAt, tz)}</p>
