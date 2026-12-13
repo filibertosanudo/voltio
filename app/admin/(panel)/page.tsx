@@ -72,7 +72,7 @@ export default async function DashboardPage() {
         </p>
       )}
 
-      <ul className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
+      <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 xl:grid-cols-4">
         {stats.map((stat) => (
           <li key={stat.label}>
             <Link href={stat.href} className="card block p-5 transition hover:-translate-y-0.5 hover:border-ink">
@@ -85,7 +85,7 @@ export default async function DashboardPage() {
       </ul>
 
       {actor.role === "OWNER" && (
-        <ul className="mt-4 grid gap-4 sm:grid-cols-3">
+        <ul className="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-3">
           <li className="card bg-ink p-5 text-white">
             <p className="text-sm text-white/60">Cobrado este mes</p>
             <p className="mt-2 font-display text-3xl font-bold tabular-nums text-volt">{formatMoney(data.monthRevenueCents, business.currency)}</p>
@@ -105,7 +105,7 @@ export default async function DashboardPage() {
         </ul>
       )}
 
-      <div className="mt-8 grid gap-6 xl:grid-cols-3">
+      <div className="mt-8 grid grid-cols-1 gap-6 xl:grid-cols-3">
         <AttentionList
           title="Esperan respuesta del cliente"
           description="Una llamada suele destrabarlas."
